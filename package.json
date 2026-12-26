@@ -1,0 +1,22 @@
+{
+  "name": "set-tempo-from-clip",
+  "version": "1.0.1",
+  "description": "Right-click an audio clip to set the Live set's tempo to it.",
+  "author": "stereoesque",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.14.1"
+  },
+  "scripts": {
+    "test": "node --test \"test/*.test.js\"",
+    "setup": "npm install --no-save ./vendor/ableton-extensions-sdk-1.0.0-beta.2.tgz ./vendor/ableton-extensions-cli-1.0.0-beta.2.tgz",
+    "build": "node scripts/bundle.js dist/extension.js",
+    "start": "npm run build && ableton-extensions-cli run",
+    "package": "npm run build && ableton-extensions-cli package -o dist/extension.ablx && node scripts/name-installer.js"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.1"
+  }
+}

@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.env
+.DS_Store
+*.ablx
+
+# Ableton's SDK packages may not be passed on. Only the note stays.
+vendor/*
+!vendor/README.md

@@ -1,0 +1,7 @@
+{
+  "name": "Set Tempo from Clip",
+  "author": "stereoesque",
+  "version": "1.0.1",
+  "entry": "dist/extension.js",
+  "minimumApiVersion": "1.0.0"
+}
